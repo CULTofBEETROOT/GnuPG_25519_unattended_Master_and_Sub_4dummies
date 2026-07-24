@@ -45,9 +45,9 @@ rm -R /home/$USER/Downloads/batchgpgtmp;
         chmod -R 777 /home/$USER/Downloads/myKeys;
         mkdir -p /home/$USER/Downloads/runEmails;
         chmod -R 777 /home/$USER/Downloads/runEmails;
-        sed -i 's/exit 1/exitOne/' /home/$USER/Downloads/batchgpgtmp/"$mlddrss.sh" 
+        sed -i 's/exit 1/One/' /home/$USER/Downloads/batchgpgtmp/"$mlddrss.sh" 
         sed 's/exit//' /home/$USER/Downloads/batchgpgtmp/"$mlddrss.sh" > /home/$USER/Downloads/runEmails/"$mlddrss.sh"
-	sed -i 's/exitOne/exit 1/' /home/$USER/Downloads/runEmails/"$mlddrss.sh"
+	sed -i 's/One/exit 1/' /home/$USER/Downloads/runEmails/"$mlddrss.sh"
         echo "gpg --homedir \"/root/gpg/.gnupg$ownername\" --export --armor \"$mlddrss\" > \"/home/$USER/Downloads/myKeys/${mlddrss}_public.asc\"" >>  /home/$USER/Downloads/runEmails/"$mlddrss.sh"
         echo "gpg --homedir \"/root/gpg/.gnupg$ownername\" --export-secret-keys --armor \"$mlddrss\" > \"/home/$USER/Downloads/myKeys/${mlddrss}_secret.asc\"" >>  /home/$USER/Downloads/runEmails/"$mlddrss.sh"
         echo "exit" >> /home/$USER/Downloads/runEmails/"$mlddrss.sh"
