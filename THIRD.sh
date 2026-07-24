@@ -12,7 +12,7 @@ set GNUPG_HOME "$USER_HOME/.gnupg"
 set NAME_REAL "someUserRealName"
 set EMAIL "some.body@example.com"
 set COMMENT "automated ED25519 key"
-set EXPIRATION "1d"
+set EXPIRATION "1y"
 
 set ::env(GNUPGHOME) $GNUPG_HOME
 
