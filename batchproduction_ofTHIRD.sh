@@ -58,7 +58,7 @@ rm -R /home/$USER/Downloads/batchgpgtmp;
     chmod 777 /home/$USER/Downloads/runEmails/*.sh;
 
     for f in /home/$USER/Downloads/runEmails/*.sh; do 
-	"$f" ; 
+		"$f" ; 
     done
     mv /root/gpg/.gnupg* /mnt/usb_gpg/
 }
