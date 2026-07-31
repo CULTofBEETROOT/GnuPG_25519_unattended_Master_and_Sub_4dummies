@@ -47,10 +47,10 @@ rm -rf /home/$USER/Downloads/batchgpgtmp;
         sed 's/exit//' /home/$USER/Downloads/batchgpgtmp/"$mlddrssT.sh" > /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
 	# Remove the temporary file
         rm /home/$USER/Downloads/batchgpgtmp/$mlddrssT.sh;
-	sed -i 's/One/exit 1/' /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
+		sed -i 's/One/exit 1/' /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
         echo "gpg --homedir \"/mnt/usb_gpg/.gnupg$mlddrssT\" --export --armor \"$mlddrss\" > \"/home/$USER/Downloads/myKeys/${mlddrssT}_public.asc\"" >>  /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
         echo "gpg --homedir \"/mnt/usb_gpg/.gnupg$mlddrssT\" --export-secret-keys --armor \"$mlddrss\" > \"/home/$USER/Downloads/myKeys/${mlddrssT}_secret.asc\"" >>  /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
-	echo "cat \"/home/$USER/Downloads/myKeys/${mlddrssT}_public.asc\" | curl -T - https://keys.openpgp.org" >>  /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
+		echo "cat \"/home/$USER/Downloads/myKeys/${mlddrssT}_public.asc\" | curl -T - https://keys.openpgp.org" >>  /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
         echo "exit" >> /home/$USER/Downloads/runEmails/"$mlddrssT.sh"
         echo "Processed owner: $ownername, email: $mlddrss"
         echo "use your keys from /home/$USER/Downloads/myKeys and eventually delete this directory!"
