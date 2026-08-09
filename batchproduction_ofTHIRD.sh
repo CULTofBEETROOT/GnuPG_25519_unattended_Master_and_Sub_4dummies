@@ -63,6 +63,7 @@ rm -rf /home/$USER/Downloads/batchgpgtmp;
     for f in /home/$USER/Downloads/runEmails/*.sh; do 
 		"$f" ; 
     done
+	gpg --import /home/$USER/Downloads/myKeys/*.asc
     mv /root/gpg/.gnupg* /mnt/usb_gpg/
 }
 
